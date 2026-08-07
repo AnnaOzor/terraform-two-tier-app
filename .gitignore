@@ -1,0 +1,54 @@
+# ==========================
+# Terraform
+# ==========================
+
+# Terraform working directory
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform variables (contains secrets)
+*.tfvars
+!terraform.tfvars.example
+
+# Terraform plan files
+*.tfplan
+tfplan
+
+# Lock file (keep this!)
+# Do NOT ignore .terraform.lock.hcl
+# It should be committed to version control.
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# ==========================
+# macOS
+# ==========================
+
+.DS_Store
+
+# ==========================
+# IDEs
+# ==========================
+
+.vscode/
+.idea/
+
+# ==========================
+# Logs
+# ==========================
+
+*.log
